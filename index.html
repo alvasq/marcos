@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Bíblico - Evangelio de Marcos</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .quiz-container {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            max-width: 800px;
+            width: 100%;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .title {
+            font-size: 2.5em;
+            color: #4a5568;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .file-input-container {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            border: 2px dashed #cbd5e0;
+            border-radius: 12px;
+            background: #f7fafc;
+        }
+
+        .file-input {
+            display: none;
+        }
+
+        .file-label {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .file-label:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        .progress-container {
+            background: #e2e8f0;
+            border-radius: 25px;
+            height: 8px;
+            margin-bottom: 20px;
+            overflow: hidden;
+        }
+
+        .progress-bar {
+            background: linear-gradient(90deg, #48bb78, #38a169);
+            height: 100%;
+            transition: width 0.3s ease;
+            border-radius: 25px;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 30px;
+            font-weight: 600;
+            color: #4a5568;
+        }
+
+        .timer {
+            background: linear-gradient(135deg, #ff6b6b, #ee5a52);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-size: 1.2em;
+            font-weight: bold;
+            animation: pulse 1s infinite;
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.05);
+            }
+
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        .timer.warning {
+            background: linear-gradient(135deg, #ff8c00, #ff7700);
+            animation: shake 0.5s infinite;
+        }
+
+        @keyframes shake {
+
+            0%,
+            100% {
+                transform: translateX(0);
+            }
+
+            25% {
+                transform: translateX(-5px);
+            }
+
+            75% {
+                transform: translateX(5px);
+            }
+        }
+
+        .chapter-selector {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .chapter-btn {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            margin: 0 10px;
+            border-radius: 25px;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+        }
+
+        .chapter-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        .chapter-btn.active {
+            background: linear-gradient(135deg, #48bb78, #38a169);
+        }
+
+        .question-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            border-left: 5px solid #667eea;
+        }
+
+        .question-text {
+            font-size: 1.4em;
+            color: #2d3748;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .answers-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .answer-btn {
+            background: linear-gradient(135deg, #f7fafc, #edf2f7);
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 15px 20px;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: left;
+            color: #4a5568;
+            font-weight: 500;
+        }
+
+        .answer-btn:hover {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+        }
+
+        .answer-btn.correct {
+            background: linear-gradient(135deg, #48bb78, #38a169);
+            color: white;
+            border-color: #38a169;
+            animation: correctPulse 0.6s ease;
+        }
+
+        .answer-btn.incorrect {
+            background: linear-gradient(135deg, #f56565, #e53e3e);
+            color: white;
+            border-color: #e53e3e;
+            animation: shake 0.5s ease;
+        }
+
+        @keyframes correctPulse {
+            0% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.05);
+            }
+
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        .completion-card {
+            text-align: center;
+            background: linear-gradient(135deg, #48bb78, #38a169);
+            color: white;
+            padding: 40px;
+            border-radius: 20px;
+            margin-top: 20px;
+        }
+
+        .completion-title {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+
+        .completion-stats {
+            font-size: 1.3em;
+            margin-bottom: 25px;
+        }
+
+        .restart-btn {
+            background: white;
+            color: #48bb78;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 25px;
+            font-size: 1.2em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .restart-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .feedback {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 1.2em;
+            font-weight: 600;
+        }
+
+        .feedback.correct {
+            color: #38a169;
+        }
+
+        .feedback.incorrect {
+            color: #e53e3e;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: #4a5568;
+            font-size: 1.2em;
+        }
+
+        @media (max-width: 768px) {
+            .answers-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .title {
+                font-size: 2em;
+            }
+
+            .quiz-container {
+                padding: 20px;
+            }
+
+            .chapter-btn {
+                margin: 5px;
+                padding: 10px 20px;
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="quiz-container">
+        <div class="header">
+            <h1 class="title">📖 Quiz Bíblico</h1>
+            <p style="color: #718096; font-size: 1.1em;">Evangelio de Marcos</p>
+        </div>
+
+
+
+        <div id="quizInterface" style="display: none;">
+            <div class="chapter-selector" id="chapterSelector">
+                <!-- Los botones de capítulos se cargarán aquí -->
+            </div>
+
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+
+            <div class="stats">
+                <span>Capítulo: <span id="currentChapter"></span></span>
+                <span>Pregunta: <span id="currentQuestion">1</span> de <span id="totalQuestions">0</span></span>
+                <span>Correctas: <span id="correctCount">0</span></span>
+            </div>
+
+            <div class="timer" id="timer">25</div>
+
+            <div id="quizContent">
+                <!-- El contenido del quiz se cargará aquí -->
+            </div>
+
+            <div class="feedback" id="feedback"></div>
+        </div>
+    </div>
+
+    <script>
+        let quizData = {};
+        let currentChapter = '';
+        let currentQuestionIndex = 0;
+        let timeLeft = 25;
+        let timer = null;
+        let correctAnswers = 0;
+        let totalAnswered = 0;
+
+
+
+        // ✅ Leer JSON por defecto
+        async function loadDefaultQuiz() {
+            try {
+                const response = await fetch("./preguntas.json");
+                if (!response.ok) throw new Error("No se pudo cargar preguntas.json");
+                quizData = await response.json();
+                initializeQuiz();
+            } catch (error) {
+                console.error("Error cargando JSON:", error);
+                document.getElementById("quizContent").innerHTML = `
+          <div class="loading">
+            ⚠️ Error al cargar preguntas.json<br>
+            Asegúrate de que el archivo exista en la misma carpeta.
+          </div>`;
+            }
+        }
+
+        function initializeQuiz() {
+            document.getElementById('quizInterface').style.display = 'block';
+            setupChapterButtons();
+            const firstChapter = Object.keys(quizData)[0];
+            selectChapter(firstChapter);
+        }
+
+        function setupChapterButtons() {
+            const chapterSelector = document.getElementById('chapterSelector');
+            chapterSelector.innerHTML = '';
+            Object.keys(quizData).forEach((chapter, index) => {
+                const btn = document.createElement('button');
+                btn.className = 'chapter-btn';
+                btn.textContent = chapter;
+                btn.onclick = () => selectChapter(chapter);
+                if (index === 0) btn.classList.add('active');
+                chapterSelector.appendChild(btn);
+            });
+        }
+
+        function selectChapter(chapter) {
+            currentChapter = chapter;
+            currentQuestionIndex = 0;
+            correctAnswers = 0;
+            totalAnswered = 0;
+
+            // Actualizar botones de capítulo
+            document.querySelectorAll('.chapter-btn').forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.textContent === chapter) {
+                    btn.classList.add('active');
+                }
+            });
+
+            document.getElementById('currentChapter').textContent = chapter;
+            loadNextQuestion();
+        }
+
+        function findNextQuestion() {
+            // Buscar la siguiente pregunta no contestada
+            let found = false;
+            for (let i = 0; i < quizData[currentChapter].length; i++) {
+                if (!quizData[currentChapter][i].contestada) {
+                    currentQuestionIndex = i;
+                    found = true;
+                    break;
+                }
+            }
+
+            if (found) {
+                loadNextQuestion();
+            } else {
+                showChapterCompletion();
+            }
+        }
+
+        function loadNextQuestion() {
+            const questions = quizData[currentChapter].filter(q => !q.contestada);
+
+            if (questions.length === 0) {
+                showChapterCompletion();
+                return;
+            }
+
+            // Verificar que el índice actual apunte a una pregunta no contestada
+            if (currentQuestionIndex >= quizData[currentChapter].length ||
+                quizData[currentChapter][currentQuestionIndex].contestada) {
+                findNextQuestion();
+                return;
+            }
+
+            const question = quizData[currentChapter][currentQuestionIndex];
+            displayQuestion(question);
+            updateStats();
+            startTimer();
+        }
+
+        function displayQuestion(question) {
+            const quizContent = document.getElementById('quizContent');
+
+            // Crear una copia de las respuestas con sus índices originales
+            const shuffledAnswers = question.respuestas.map((answer, originalIndex) => ({
+                ...answer,
+                originalIndex
+            }));
+
+            // Mezclar las respuestas aleatoriamente
+            for (let i = shuffledAnswers.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffledAnswers[i], shuffledAnswers[j]] = [shuffledAnswers[j], shuffledAnswers[i]];
+            }
+
+            quizContent.innerHTML = `
+                <div class="question-card">
+                    <div class="question-text">${question.pregunta}</div>
+                    <div class="answers-grid">
+                        ${shuffledAnswers.map((answer, shuffledIndex) => `
+                            <button class="answer-btn" onclick="selectAnswer(${answer.originalIndex}, this)">
+                                ${answer.texto}
+                            </button>
+                        `).join('')}
+                    </div>
+                </div>
+            `;
+
+            document.getElementById('feedback').innerHTML = '';
+        }
+
+        function selectAnswer(originalAnswerIndex, buttonElement) {
+            clearInterval(timer);
+
+            const question = quizData[currentChapter][currentQuestionIndex];
+            const selectedAnswer = question.respuestas[originalAnswerIndex];
+            const correctAnswer = question.respuestas.find(a => a.correcta);
+
+            // Deshabilitar todos los botones
+            document.querySelectorAll('.answer-btn').forEach(btn => btn.disabled = true);
+
+            if (selectedAnswer.correcta) {
+                buttonElement.classList.add('correct');
+                const feedback = document.getElementById('feedback');
+                feedback.textContent = '✅ ¡Correcto!';
+                feedback.className = 'feedback correct';
+                correctAnswers++;
+                question.estado = 'correcta';
+            } else {
+                buttonElement.classList.add('incorrect');
+                document.querySelectorAll('.answer-btn').forEach(btn => {
+                    if (btn.textContent.trim() === correctAnswer.texto) {
+                        btn.classList.add('correct');
+                    }
+                });
+                const feedback = document.getElementById('feedback');
+                feedback.textContent = `❌ Incorrecto. La respuesta correcta era: ${correctAnswer.texto}`;
+                feedback.className = 'feedback incorrect';
+                question.estado = 'incorrecta';
+            }
+
+            question.contestada = true;
+            totalAnswered++;
+
+            setTimeout(() => {
+                findNextQuestion();
+            }, 2500);
+        }
+
+        function timeExpired() {
+            clearInterval(timer);
+
+            const question = quizData[currentChapter][currentQuestionIndex];
+            const correctAnswer = question.respuestas.find(a => a.correcta);
+
+            document.querySelectorAll('.answer-btn').forEach(btn => {
+                btn.disabled = true;
+                if (btn.textContent.trim() === correctAnswer.texto) {
+                    btn.classList.add('correct');
+                }
+            });
+
+            const feedback = document.getElementById('feedback');
+            feedback.textContent = `⏰ Tiempo agotado. La respuesta correcta era: ${correctAnswer.texto}`;
+            feedback.className = 'feedback incorrect';
+
+            question.contestada = true;
+            question.estado = 'tiempo_agotado';
+            totalAnswered++;
+
+            setTimeout(() => {
+                findNextQuestion();
+            }, 2500);
+        }
+
+        function startTimer() {
+            timeLeft = 25;
+            updateTimerDisplay();
+
+            timer = setInterval(() => {
+                timeLeft--;
+                updateTimerDisplay();
+
+                if (timeLeft <= 5) {
+                    document.getElementById('timer').classList.add('warning');
+                }
+
+                if (timeLeft <= 0) {
+                    timeExpired();
+                }
+            }, 1000);
+        }
+
+        function updateTimerDisplay() {
+            const timerElement = document.getElementById('timer');
+            timerElement.textContent = timeLeft;
+
+            if (timeLeft > 5) {
+                timerElement.classList.remove('warning');
+            }
+        }
+
+
+        function updateStats() {
+            const totalQuestions = quizData[currentChapter].length;
+            const answeredQuestions = quizData[currentChapter].filter(q => q.contestada).length;
+
+            document.getElementById('currentQuestion').textContent = answeredQuestions + 1;
+            document.getElementById('totalQuestions').textContent = totalQuestions;
+            document.getElementById('correctCount').textContent = correctAnswers;
+
+            const progress = (answeredQuestions / totalQuestions) * 100;
+            document.getElementById('progressBar').style.width = progress + '%';
+        }
+
+        function showChapterCompletion() {
+            clearInterval(timer);
+
+            const totalQuestions = quizData[currentChapter].length;
+            const percentage = Math.round((correctAnswers / totalQuestions) * 100);
+
+            document.getElementById('quizContent').innerHTML = `
+                <div class="completion-card">
+                    <div class="completion-title">🎉 ¡Capítulo Completado!</div>
+                    <div class="completion-stats">
+                        Respondiste correctamente ${correctAnswers} de ${totalQuestions} preguntas<br>
+                        Puntuación: ${percentage}%
+                    </div>
+                    <button class="restart-btn" onclick="selectChapter(currentChapter)">
+                        🔄 Reiniciar Capítulo
+                    </button>
+                </div>
+            `;
+
+            document.getElementById('feedback').innerHTML = '';
+        }
+
+        // Mostrar instrucciones iniciales
+        document.getElementById('quizContent').innerHTML = `
+            <div class="loading">
+                <p>📚 Carga tu archivo JSON con las preguntas para comenzar el quiz</p>
+                <p style="margin-top: 10px; font-size: 0.9em; color: #718096;">
+                    El archivo debe contener las preguntas organizadas por capítulos
+                </p>
+            </div>
+        `;
+        document.addEventListener("DOMContentLoaded", loadDefaultQuiz);
+    </script>
+</body>
+
+</html>

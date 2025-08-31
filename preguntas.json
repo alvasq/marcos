@@ -1,0 +1,2674 @@
+{
+  "Marcos 1": [
+    {
+      "pregunta": "¿Quién predicaba en el desierto según el inicio del Evangelio de Marcos?",
+      "respuestas": [
+        {"texto": "Juan el Bautista", "correcta": true},
+        {"texto": "Jesús de Nazaret", "correcta": false},
+        {"texto": "El profeta Isaías", "correcta": false},
+        {"texto": "Pedro el pescador", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué comía Juan el Bautista en el desierto?",
+      "respuestas": [
+        {"texto": "Langostas y miel silvestre", "correcta": true},
+        {"texto": "Pan y pescado", "correcta": false},
+        {"texto": "Frutos y raíces", "correcta": false},
+        {"texto": "Maná del cielo", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿En qué río fue bautizado Jesús?",
+      "respuestas": [
+        {"texto": "Río Jordán", "correcta": true},
+        {"texto": "Río Nilo", "correcta": false},
+        {"texto": "Mar de Galilea", "correcta": false},
+        {"texto": "Río Éufrates", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué vio Jesús descender sobre él después de su bautismo?",
+      "respuestas": [
+        {"texto": "Al Espíritu como paloma", "correcta": true},
+        {"texto": "Un rayo de luz", "correcta": false},
+        {"texto": "Ángeles cantando", "correcta": false},
+        {"texto": "Una nube blanca", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué dijo la voz del cielo en el bautismo de Jesús?",
+      "respuestas": [
+        {"texto": "Tú eres mi Hijo amado, en ti tengo complacencia", "correcta": true},
+        {"texto": "Este es el Salvador del mundo", "correcta": false},
+        {"texto": "He aquí el Cordero de Dios", "correcta": false},
+        {"texto": "Tú eres el Mesías prometido", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Dónde fue tentado Jesús después de su bautismo?",
+      "respuestas": [
+        {"texto": "En el desierto", "correcta": true},
+        {"texto": "En el monte Sinaí", "correcta": false},
+        {"texto": "En el jardín de Getsemaní", "correcta": false},
+        {"texto": "En el templo de Jerusalén", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Quiénes fueron los primeros discípulos llamados por Jesús?",
+      "respuestas": [
+        {"texto": "Simón y Andrés", "correcta": true},
+        {"texto": "Juan y Santiago", "correcta": false},
+        {"texto": "Mateo y Tomás", "correcta": false},
+        {"texto": "Felipe y Bartolomé", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿A qué se dedicaban Simón y Andrés antes de seguir a Jesús?",
+      "respuestas": [
+        {"texto": "Eran pescadores", "correcta": true},
+        {"texto": "Eran carpinteros", "correcta": false},
+        {"texto": "Eran agricultores", "correcta": false},
+        {"texto": "Eran comerciantes", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿En qué ciudad predicaba Jesús en la sinagoga?",
+      "respuestas": [
+        {"texto": "Capernaúm", "correcta": true},
+        {"texto": "Nazaret", "correcta": false},
+        {"texto": "Jerusalén", "correcta": false},
+        {"texto": "Belén", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué hizo Jesús con el hombre que tenía un espíritu impuro en la sinagoga?",
+      "respuestas": [
+        {"texto": "Lo reprendió y sanó", "correcta": true},
+        {"texto": "Lo ignoró", "correcta": false},
+        {"texto": "Lo sacó fuera", "correcta": false},
+        {"texto": "Le pidió que volviera otro día", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿A qué casa fue Jesús después de salir de la sinagoga?",
+      "respuestas": [
+        {"texto": "Casa de Simón y Andrés", "correcta": true},
+        {"texto": "Casa de Zaqueo", "correcta": false},
+        {"texto": "Casa de Herodes", "correcta": false},
+        {"texto": "Casa de María y Marta", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Quién estaba enferma con fiebre en la casa de Simón?",
+      "respuestas": [
+        {"texto": "La suegra de Simón", "correcta": true},
+        {"texto": "La hija de Simón", "correcta": false},
+        {"texto": "La esposa de Andrés", "correcta": false},
+        {"texto": "La madre de Jesús", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué hizo la suegra de Simón después de ser sanada?",
+      "respuestas": [
+        {"texto": "Les servía", "correcta": true},
+        {"texto": "Se fue de la casa", "correcta": false},
+        {"texto": "Empezó a predicar", "correcta": false},
+        {"texto": "Durmió profundamente", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Por qué no dejaba Jesús que los demonios hablaran?",
+      "respuestas": [
+        {"texto": "Porque le conocían", "correcta": true},
+        {"texto": "Porque mentían", "correcta": false},
+        {"texto": "Porque gritaban muy fuerte", "correcta": false},
+        {"texto": "Porque asustaban a la gente", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿A qué lugar se retiró Jesús muy de madrugada para orar?",
+      "respuestas": [
+        {"texto": "A un lugar solitario", "correcta": true},
+        {"texto": "Al monte de los Olivos", "correcta": false},
+        {"texto": "Al templo", "correcta": false},
+        {"texto": "Al desierto de Judea", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    }
+  ],
+  "Marcos 2": [
+    {
+      "pregunta": "¿Cómo trajeron al paralítico ante Jesús?",
+      "respuestas": [
+        {"texto": "Abriendo el techo y bajándolo en una camilla", "correcta": true},
+        {"texto": "Entrando por la puerta principal", "correcta": false},
+        {"texto": "Esperando a que saliera Jesús", "correcta": false},
+        {"texto": "Gritando hasta que Jesús los atendiera", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué dijo Jesús primero al paralítico?",
+      "respuestas": [
+        {"texto": "Hijo, tus pecados te son perdonados", "correcta": true},
+        {"texto": "Levántate y anda", "correcta": false},
+        {"texto": "Quiero limpiarte", "correcta": false},
+        {"texto": "Tu fe te ha sanado", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué cuestionaban los escribas en su corazón cuando Jesús perdonó los pecados?",
+      "respuestas": [
+        {"texto": "Que solo Dios puede perdonar pecados", "correcta": true},
+        {"texto": "Que el paralítico no estaba realmente enfermo", "correcta": false},
+        {"texto": "Que Jesús no era un rabino autorizado", "correcta": false},
+        {"texto": "Que el perdón requería sacrificios", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿A quién llamó Jesús mientras pasaba por la orilla del mar?",
+      "respuestas": [
+        {"texto": "A Leví, hijo de Alfeo", "correcta": true},
+        {"texto": "A Nicodemo, el fariseo", "correcta": false},
+        {"texto": "A Zaqueo, el publicano", "correcta": false},
+        {"texto": "A Bartimeo, el ciego", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué oficio tenía Leví antes de seguir a Jesús?",
+      "respuestas": [
+        {"texto": "Recaudador de impuestos", "correcta": true},
+        {"texto": "Pescador", "correcta": false},
+        {"texto": "Agricultor", "correcta": false},
+        {"texto": "Escriba", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Dónde hizo Jesús un banquete con muchos publicanos y pecadores?",
+      "respuestas": [
+        {"texto": "En la casa de Leví", "correcta": true},
+        {"texto": "En la sinagoga", "correcta": false},
+        {"texto": "En el templo", "correcta": false},
+        {"texto": "En la playa", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué cuestionaban los fariseos acerca de los discípulos de Jesús?",
+      "respuestas": [
+        {"texto": "Por qué comían con publicanos y pecadores", "correcta": true},
+        {"texto": "Por qué no ayunaban", "correcta": false},
+        {"texto": "Por qué no lavaban sus manos", "correcta": false},
+        {"texto": "Por qué trabajaban en sábado", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Con qué comparó Jesús su presencia entre sus discípulos?",
+      "respuestas": [
+        {"texto": "Con el novio en una boda", "correcta": true},
+        {"texto": "Con un pastor y sus ovejas", "correcta": false},
+        {"texto": "Con un médico y sus pacientes", "correcta": false},
+        {"texto": "Con un padre y sus hijos", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué ejemplo usó Jesús para hablar sobre el ayuno?",
+      "respuestas": [
+        {"texto": "Remiendo de paño nuevo en vestido viejo", "correcta": true},
+        {"texto": "Semilla que crece en tierra fértil", "correcta": false},
+        {"texto": "Lámpara debajo de un almud", "correcta": false},
+        {"texto": "Red que recoge toda clase de peces", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué hicieron los discípulos que escandalizó a los fariseos?",
+      "respuestas": [
+        {"texto": "Arrancar espigas en sábado", "correcta": true},
+        {"texto": "Comer sin lavarse las manos", "correcta": false},
+        {"texto": "Sanar enfermos en sábado", "correcta": false},
+        {"texto": "Recoger limosnas en sábado", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué ejemplo bíblico usó Jesús para defender a sus discípulos?",
+      "respuestas": [
+        {"texto": "David comiendo los panes de la proposición", "correcta": true},
+        {"texto": "Elías siendo alimentado por cuervos", "correcta": false},
+        {"texto": "Moisés recibiendo los mandamientos", "correcta": false},
+        {"texto": "Abraham ofreciendo Isaac", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué dijo Jesús que era el sábado para el hombre?",
+      "respuestas": [
+        {"texto": "El sábado fue hecho por causa del hombre", "correcta": true},
+        {"texto": "El sábado es día de descanso absoluto", "correcta": false},
+        {"texto": "El sábado debe ser guardado estrictamente", "correcta": false},
+        {"texto": "El sábado es el día más importante", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué afirmó Jesús sobre su autoridad respecto al sábado?",
+      "respuestas": [
+        {"texto": "El Hijo del Hombre es Señor del sábado", "correcta": true},
+        {"texto": "El sábado debe ser abolido", "correcta": false},
+        {"texto": "Los discípulos pueden ignorar el sábado", "correcta": false},
+        {"texto": "El sábado es solo para los judíos", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué hicieron los fariseos después de la controversia del sábado?",
+      "respuestas": [
+        {"texto": "Conspirar con los herodianos contra Jesús", "correcta": true},
+        {"texto": "Aceptar las enseñanzas de Jesús", "correcta": false},
+        {"texto": "Retirarse en silencio", "correcta": false},
+        {"texto": "Unirse a los discípulos", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué principio estableció Jesús sobre el propósito del sábado?",
+      "respuestas": [
+        {"texto": "El sábado fue hecho para el hombre, y no el hombre para el sábado", "correcta": true},
+        {"texto": "El sábado debe guardarse estrictamente", "correcta": false},
+        {"texto": "El sábado es solo para descansar", "correcta": false},
+        {"texto": "El sábado puede ignorarse si hay necesidad", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    }
+  ],
+  "Marcos 3": [
+    {
+      "pregunta": "¿Qué hizo Jesús en la sinagoga que enojó a los fariseos?",
+      "respuestas": [
+        {"texto": "Sanó a un hombre con la mano seca en sábado", "correcta": true},
+        {"texto": "Enseñó sin su autorización", "correcta": false},
+        {"texto": "Permitió que mujeres escucharan", "correcta": false},
+        {"texto": "Criticó las tradiciones farisaicas", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué preguntó Jesús a los fariseos antes de sanar al hombre de la mano seca?",
+      "respuestas": [
+        {"texto": "¿Es lícito en sábado hacer bien o hacer mal?", "correcta": true},
+        {"texto": "¿Por qué me ponen trampas?", "correcta": false},
+        {"texto": "¿Quieren ver un milagro?", "correcta": false},
+        {"texto": "¿Creen que puedo sanarlo?", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Cómo reaccionaron los fariseos después de la sanidad en sábado?",
+      "respuestas": [
+        {"texto": "Salieron y conspiraron con los herodianos", "correcta": true},
+        {"texto": "Se arrepintieron de sus corazones", "correcta": false},
+        {"texto": "Alabaron a Dios por el milagro", "correcta": false},
+        {"texto": "Le pidieron perdón a Jesús", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿A dónde se retiró Jesús con sus discípulos después de la confrontación?",
+      "respuestas": [
+        {"texto": "Al mar", "correcta": true},
+        {"texto": "Al desierto", "correcta": false},
+        {"texto": "Al monte", "correcta": false},
+        {"texto": "A otra sinagoga", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿De qué regiones venía la gente a Jesús?",
+      "respuestas": [
+        {"texto": "De Galilea, Judea, Jerusalén, Idumea, Transjordania, Tiro y Sidón", "correcta": true},
+        {"texto": "Solo de Galilea y Judea", "correcta": false},
+        {"texto": "De todas las naciones del mundo", "correcta": false},
+        {"texto": "Principalmente de Jerusalén", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Por qué Jesús pidió una barca?",
+      "respuestas": [
+        {"texto": "Para que la multitud no lo aplastara", "correcta": true},
+        {"texto": "Para pescar con sus discípulos", "correcta": false},
+        {"texto": "Para cruzar a la otra orilla", "correcta": false},
+        {"texto": "Para enseñar desde el mar", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Cómo se llamaban los doce apóstoles que Jesús escogió?",
+      "respuestas": [
+        {"texto": "Simón (Pedro), Jacobo, Juan, Andrés, Felipe, Bartolomé, Mateo, Tomás, Jacobo hijo de Alfeo, Tadeo, Simón el Cananista y Judas Iscariote", "correcta": true},
+        {"texto": "Pedro, Juan, Mateo, Lucas, Marcos, Andrés, Felipe, Tomás, Bartolomé, Judas, Simón y Santiago", "correcta": false},
+        {"texto": "Simón, Andrés, Jacobo, Juan, Felipe, Natanael, Mateo, Tomás, Santiago, Judas, Simón y Matías", "correcta": false},
+        {"texto": "Pedro, Juan, Jacobo, Andrés, Felipe, Bartolomé, Tomás, Mateo, Santiago, Judas, Simón y Juan Marcos", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué apodo dio Jesús a Jacobo y Juan?",
+      "respuestas": [
+        {"texto": "Boanerges (Hijos del trueno)", "correcta": true},
+        {"texto": "Pescadores de hombres", "correcta": false},
+        {"texto": "Columnas de la fe", "correcta": false},
+        {"texto": "Heraldos del reino", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué acusación hicieron los escribas que habían venido de Jerusalén?",
+      "respuestas": [
+        {"texto": "Que Jesús echaba fuera demonios por Beelzebú", "correcta": true},
+        {"texto": "Que Jesús era un falso profeta", "correcta": false},
+        {"texto": "Que Jesús quebrantaba la ley", "correcta": false},
+        {"texto": "Que Jesús engañaba al pueblo", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Cómo respondió Jesús a la acusación de echar demonios por Beelzebú?",
+      "respuestas": [
+        {"texto": "Un reino dividido contra sí mismo no puede permanecer", "correcta": true},
+        {"texto": "Ustedes no conocen las Escrituras", "correcta": false},
+        {"texto": "El que no está conmigo, está contra mí", "correcta": false},
+        {"texto": "Por sus frutos los conoceréis", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué pecado dijo Jesús que no tendría perdón?",
+      "respuestas": [
+        {"texto": "Blasfemia contra el Espíritu Santo", "correcta": true},
+        {"texto": "Negar al Hijo del Hombre", "correcta": false},
+        {"texto": "Adulterio", "correcta": false},
+        {"texto": "Robar", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué dijo Jesús acerca de los que hacen la voluntad de Dios?",
+      "respuestas": [
+        {"texto": "Estos son mi hermano, mi hermana y mi madre", "correcta": true},
+        {"texto": "Serán primeros en el reino de los cielos", "correcta": false},
+        {"texto": "Recibirán cien veces más", "correcta": false},
+        {"texto": "Entrarán por la puerta estrecha", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Quién llegó donde estaba Jesús mientras enseñaba?",
+      "respuestas": [
+        {"texto": "Su madre y sus hermanos", "correcta": true},
+        {"texto": "Los fariseos y saduceos", "correcta": false},
+        {"texto": "Los sumos sacerdotes", "correcta": false},
+        {"texto": "Los romanos", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué querían la madre y hermanos de Jesús?",
+      "respuestas": [
+        {"texto": "Hablar con él", "correcta": true},
+        {"texto": "Llevarlo a casa", "correcta": false},
+        {"texto": "Unirse a sus discípulos", "correcta": false},
+        {"texto": "Protegerlo de la multitud", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué pregunta hizo Jesús cuando le avisaron que su familia lo buscaba?",
+      "respuestas": [
+        {"texto": "¿Quién es mi madre y mis hermanos?", "correcta": true},
+        {"texto": "¿Por qué me buscan?", "correcta": false},
+        {"texto": "¿Qué quieren de mí?", "correcta": false},
+        {"texto": "¿No saben que debo ocuparme de las cosas de mi Padre?", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    }
+  ],
+  "Marcos 4": [
+    {
+      "pregunta": "¿Dónde enseñaba Jesús por parábolas según Marcos 4?",
+      "respuestas": [
+        {"texto": "Junto al mar", "correcta": true},
+        {"texto": "En la sinagoga", "correcta": false},
+        {"texto": "En el templo", "correcta": false},
+        {"texto": "En el monte", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué parábola es conocida como la primera que Jesús enseñó en Marcos 4?",
+      "respuestas": [
+        {"texto": "El sembrador", "correcta": true},
+        {"texto": "El trigo y la cizaña", "correcta": false},
+        {"texto": "El grano de mostaza", "correcta": false},
+        {"texto": "La red", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué le sucedió a la semilla que cayó junto al camino?",
+      "respuestas": [
+        {"texto": "Las aves se la comieron", "correcta": true},
+        {"texto": "Se secó por el sol", "correcta": false},
+        {"texto": "No dio fruto", "correcta": false},
+        {"texto": "Creció pero con espinos", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué le sucedió a la semilla que cayó en pedregales?",
+      "respuestas": [
+        {"texto": "Brotó pronto pero se secó por falta de raíz", "correcta": true},
+        {"texto": "No brotó", "correcta": false},
+        {"texto": "Dio fruto escaso", "correcta": false},
+        {"texto": "Fue ahogada por espinos", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué le sucedió a la semilla que cayó entre espinos?",
+      "respuestas": [
+        {"texto": "Los espinos crecieron y la ahogaron", "correcta": true},
+        {"texto": "Dio fruto a pesar de los espinos", "correcta": false},
+        {"texto": "No pudo crecer", "correcta": false},
+        {"texto": "Fue pisoteada", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué le sucedió a la semilla que cayó en buena tierra?",
+      "respuestas": [
+        {"texto": "Dio fruto, a treinta, sesenta y ciento por uno", "correcta": true},
+        {"texto": "Solo dio fruto a treinta por uno", "correcta": false},
+        {"texto": "Dio fruto después de mucho tiempo", "correcta": false},
+        {"texto": "Creció pero no dio fruto", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué dijo Jesús sobre el propósito de usar parábolas?",
+      "respuestas": [
+        {"texto": "Para que viendo vean pero no perciban", "correcta": true},
+        {"texto": "Para hacer las enseñanzas más interesantes", "correcta": false},
+        {"texto": "Para que todos puedan entender fácilmente", "correcta": false},
+        {"texto": "Para cumplir la profecía de Isaías", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿A qué comparó Jesús el reino de Dios en otra parábola?",
+      "respuestas": [
+        {"texto": "Un hombre que echa semilla en la tierra", "correcta": true},
+        {"texto": "Un tesoro escondido", "correcta": false},
+        {"texto": "Una perla de gran precio", "correcta": false},
+        {"texto": "Un banquete de bodas", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué hace el hombre en la parábola de la semilla que crece?",
+      "respuestas": [
+        {"texto": "Duerme y se levanta de noche y de día", "correcta": true},
+        {"texto": "Riega la semilla constantemente", "correcta": false},
+        {"texto": "Arranca la mala hierba", "correcta": false},
+        {"texto": "Observa cómo crece sin hacer nada", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿A qué comparó Jesús el reino de Dios adicionalmente?",
+      "respuestas": [
+        {"texto": "Un grano de mostaza", "correcta": true},
+        {"texto": "Levadura en la masa", "correcta": false},
+        {"texto": "Sal de la tierra", "correcta": false},
+        {"texto": "Luz del mundo", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué dijo Jesús sobre el grano de mostaza?",
+      "respuestas": [
+        {"texto": "Es la más pequeña de las semillas pero se hace grande", "correcta": true},
+        {"texto": "Es la semilla más valiosa", "correcta": false},
+        {"texto": "Solo crece en tierra fértil", "correcta": false},
+        {"texto": "Necesita mucho cuidado", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué hacía Jesús cuando estaba solo con sus discípulos?",
+      "respuestas": [
+        {"texto": "Les explicaba todas las cosas", "correcta": true},
+        {"texto": "Oraba con ellos", "correcta": false},
+        {"texto": "Les enseñaba a sanar", "correcta": false},
+        {"texto": "Los preparaba para predicar", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué sucedió cuando Jesús y sus discípulos cruzaban el mar?",
+      "respuestas": [
+        {"texto": "Se desató una gran tempestad", "correcta": true},
+        {"texto": "Pescaron muchos peces", "correcta": false},
+        {"texto": "Jesús caminó sobre las aguas", "correcta": false},
+        {"texto": "Encontraron la otra orilla desierta", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Dónde estaba Jesús durante la tormenta?",
+      "respuestas": [
+        {"texto": "Dormía en la popa", "correcta": true},
+        {"texto": "Orando en la proa", "correcta": false},
+        {"texto": "Manejando el timón", "correcta": false},
+        {"texto": "Observando el cielo", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué hicieron los discípulos durante la tormenta?",
+      "respuestas": [
+        {"texto": "Despertaron a Jesús", "correcta": true},
+        {"texto": "Intentaron achicar el agua", "correcta": false},
+        {"texto": "Se prepararon para nadar", "correcta": false},
+        {"texto": "Comenzaron a orar", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    }
+  ],
+  "Marcos 5": [
+    {
+      "pregunta": "¿A qué región llegó Jesús después de calmar la tempestad?",
+      "respuestas": [
+        {"texto": "A la región de los gerasenos", "correcta": true},
+        {"texto": "A la región de los samaritanos", "correcta": false},
+        {"texto": "A la región de los decápolis", "correcta": false},
+        {"texto": "A la región de Tiro y Sidón", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Quién salió a encuentro de Jesús desde los sepulcros?",
+      "respuestas": [
+        {"texto": "Un hombre con espíritu inmundo", "correcta": true},
+        {"texto": "Un grupo de endemoniados", "correcta": false},
+        {"texto": "Una mujer poseída", "correcta": false},
+        {"texto": "Los sacerdotes locales", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Dónde vivía el endemoniado geraseno?",
+      "respuestas": [
+        {"texto": "En los sepulcros", "correcta": true},
+        {"texto": "En las montañas", "correcta": false},
+        {"texto": "En una cueva", "correcta": false},
+        {"texto": "En las afueras de la ciudad", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué hacía el endemoniado que nadie podia domarlo?",
+      "respuestas": [
+        {"texto": "Romper cadenas y grilletes", "correcta": true},
+        {"texto": "Atacar a los animales", "correcta": false},
+        {"texto": "Gritar día y noche", "correcta": false},
+        {"texto": "Destruir propiedades", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué preguntó Jesús al espíritu inmundo?",
+      "respuestas": [
+        {"texto": "¿Cómo te llamas?", "correcta": true},
+        {"texto": "¿Qué quieres de mí?", "correcta": false},
+        {"texto": "¿Por qué atormentas a este hombre?", "correcta": false},
+        {"texto": "¿Cuánto tiempo has estado aquí?", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Cómo respondió el espíritu acerca de su nombre?",
+      "respuestas": [
+        {"texto": "Legión somos, porque somos muchos", "correcta": true},
+        {"texto": "Mi nombre es Destructor", "correcta": false},
+        {"texto": "No tengo nombre", "correcta": false},
+        {"texto": "Soy el espíritu de impureza", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿A dónde pidieron los demonios que Jesús los enviara?",
+      "respuestas": [
+        {"texto": "A los cerdos", "correcta": true},
+        {"texto": "Al abismo", "correcta": false},
+        {"texto": "Al desierto", "correcta": false},
+        {"texto": "A otro cuerpo", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué sucedió con la manada de cerdos?",
+      "respuestas": [
+        {"texto": "Se precipitó al mar y se ahogó", "correcta": true},
+        {"texto": "Huyó hacia las montañas", "correcta": false},
+        {"texto": "Quedó poseída por los demonios", "correcta": false},
+        {"texto": "Enloqueció", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Cómo reaccionaron los habitantes del lugar ante el milagro?",
+      "respuestas": [
+        {"texto": "Le rogaron que se fuera de sus contornos", "correcta": true},
+        {"texto": "Le trajeron más enfermos", "correcta": false},
+        {"texto": "Le ofrecieron regalos", "correcta": false},
+        {"texto": "Le pidieron que enseñara", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué quería hacer el hombre que había sido endemoniado?",
+      "respuestas": [
+        {"texto": "Seguir a Jesús", "correcta": true},
+        {"texto": "Vengarse de quienes lo encadenaron", "correcta": false},
+        {"texto": "Contar a todos lo sucedido", "correcta": false},
+        {"texto": "Quedarse en los sepulcros", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué le encargó Jesús que hiciera en su tierra?",
+      "respuestas": [
+        {"texto": "Anunciar lo que el Señor había hecho", "correcta": true},
+        {"texto": "Guardar silencio sobre el milagro", "correcta": false},
+        {"texto": "Vender sus posesiones y seguirlo después", "correcta": false},
+        {"texto": "Predicar en las sinagogas", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿A qué región fue Jesús después de sanar al endemoniado?",
+      "respuestas": [
+        {"texto": "Al otro lado del mar, a su ciudad", "correcta": true},
+        {"texto": "A Jerusalén", "correcta": false},
+        {"texto": "A la región de Decápolis", "correcta": false},
+        {"texto": "A Nazaret", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Quién vino a Jesús cuando estaba junto al mar?",
+      "respuestas": [
+        {"texto": "Jairo, un principal de la sinagoga", "correcta": true},
+        {"texto": "Un centurión romano", "correcta": false},
+        {"texto": "Los fariseos", "correcta": false},
+        {"texto": "La mujer samaritana", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué le sucedía a la hija de Jairo?",
+      "respuestas": [
+        {"texto": "Estaba enferma, a punto de morir", "correcta": true},
+        {"texto": "Estaba poseída por un demonio", "correcta": false},
+        {"texto": "Estaba paralítica", "correcta": false},
+        {"texto": "Estaba ciega", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué mujer tocó el manto de Jesús mientras iba con Jairo?",
+      "respuestas": [
+        {"texto": "Una mujer con flujo de sangre", "correcta": true},
+        {"texto": "La esposa de Jairo", "correcta": false},
+        {"texto": "Una mujer samaritana", "correcta": false},
+        {"texto": "La suegra de Pedro", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    }
+  ],
+  "Marcos 6": [
+    {
+      "pregunta": "¿En qué ciudad Jesús comenzó a enseñar y causó asombro?",
+      "respuestas": [
+        {"texto": "Nazaret", "correcta": true},
+        {"texto": "Capernaúm", "correcta": false},
+        {"texto": "Jerusalén", "correcta": false},
+        {"texto": "Belén", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Cuál era el oficio de Jesús según sus conciudadanos?",
+      "respuestas": [
+        {"texto": "Carpintero", "correcta": true},
+        {"texto": "Pescador", "correcta": false},
+        {"texto": "Rabino", "correcta": false},
+        {"texto": "Agricultor", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿A qué ciudades envió Jesús a sus discípulos de dos en dos?",
+      "respuestas": [
+        {"texto": "A los lugares donde él iría", "correcta": true},
+        {"texto": "A todas las ciudades de Israel", "correcta": false},
+        {"texto": "Solo a Galilea", "correcta": false},
+        {"texto": "A Samaria", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué instruyó Jesús que hicieran si un lugar no los recibía?",
+      "respuestas": [
+        {"texto": "Sacudir el polvo de los pies", "correcta": true},
+        {"texto": "Maldecir la ciudad", "correcta": false},
+        {"texto": "Quedarse y insistir", "correcta": false},
+        {"texto": "Regresar inmediatamente", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Quién era el rey que oyó hablar de Jesús?",
+      "respuestas": [
+        {"texto": "Herodes", "correcta": true},
+        {"texto": "Pilato", "correcta": false},
+        {"texto": "César", "correcta": false},
+        {"texto": "Herodes Felipe", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿A qué profeta pensó Herodes que había resucitado Jesús?",
+      "respuestas": [
+        {"texto": "Juan el Bautista", "correcta": true},
+        {"texto": "Elías", "correcta": false},
+        {"texto": "Jeremías", "correcta": false},
+        {"texto": "Isaías", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Quién pidió la cabeza de Juan el Bautista?",
+      "respuestas": [
+        {"texto": "La hija de Herodías", "correcta": true},
+        {"texto": "Herodes Antipas", "correcta": false},
+        {"texto": "Los fariseos", "correcta": false},
+        {"texto": "Los soldados romanos", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Cómo alimentó Jesús a los cinco mil?",
+      "respuestas": [
+        {"texto": "Con cinco panes y dos peces", "correcta": true},
+        {"texto": "Con siete panes y pocos pececillos", "correcta": false},
+        {"texto": "Con pan que cayó del cielo", "correcta": false},
+        {"texto": "Con comida que trajeron los discípulos", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Cuántas cestas recogieron después de la multiplicación?",
+      "respuestas": [
+        {"texto": "Doce", "correcta": true},
+        {"texto": "Siete", "correcta": false},
+        {"texto": "Cinco", "correcta": false},
+        {"texto": "Tres", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Sobre qué caminó Jesús?",
+      "respuestas": [
+        {"texto": "Sobre el mar", "correcta": true},
+        {"texto": "Sobre las nubes", "correcta": false},
+        {"texto": "Sobre las aguas del Jordán", "correcta": false},
+        {"texto": "Sobre el techo del templo", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué pensaron los discípulos cuando vieron a Jesús caminando?",
+      "respuestas": [
+        {"texto": "Que era un fantasma", "correcta": true},
+        {"texto": "Que era Elías", "correcta": false},
+        {"texto": "Que era Juan resucitado", "correcta": false},
+        {"texto": "Que era un ángel", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué sucedió cuando Jesús subió a la barca?",
+      "respuestas": [
+        {"texto": "El viento cesó", "correcta": true},
+        {"texto": "Apareció una luz", "correcta": false},
+        {"texto": "Los discípulos cayeron al agua", "correcta": false},
+        {"texto": "Llegaron inmediatamente a la orilla", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Dónde desembarcaron después de la tormenta?",
+      "respuestas": [
+        {"texto": "En Genesaret", "correcta": true},
+        {"texto": "En Capernaúm", "correcta": false},
+        {"texto": "En Betsaida", "correcta": false},
+        {"texto": "En Tiberíades", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué hacía la gente con los enfermos donde llegaba Jesús?",
+      "respuestas": [
+        {"texto": "Los ponían en las plazas", "correcta": true},
+        {"texto": "Los llevaban al templo", "correcta": false},
+        {"texto": "Los escondían", "correcta": false},
+        {"texto": "Los llevaban a sus casas", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué querían tocar de Jesús para ser sanados?",
+      "respuestas": [
+        {"texto": "El borde de su manto", "correcta": true},
+        {"texto": "Sus manos", "correcta": false},
+        {"texto": "Sus pies", "correcta": false},
+        {"texto": "Su barba", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    }
+  ],
+  "Marcos 7": [
+    {
+      "pregunta": "¿Qué cuestionaban los fariseos acerca de los discípulos?",
+      "respuestas": [
+        {"texto": "Que comían sin lavarse las manos", "correcta": true},
+        {"texto": "Que no ayunaban", "correcta": false},
+        {"texto": "Que recogían espigas en sábado", "correcta": false},
+        {"texto": "Que comían con pecadores", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué profeta citó Jesús contra los fariseos?",
+      "respuestas": [
+        {"texto": "Isaías", "correcta": true},
+        {"texto": "Jeremías", "correcta": false},
+        {"texto": "Ezequiel", "correcta": false},
+        {"texto": "Daniel", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué honran con sus labios pero tienen lejos el corazón?",
+      "respuestas": [
+        {"texto": "A Dios", "correcta": true},
+        {"texto": "A los padres", "correcta": false},
+        {"texto": "La ley", "correcta": false},
+        {"texto": "El sábado", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué declaró Jesús que contamina al hombre?",
+      "respuestas": [
+        {"texto": "Lo que sale del corazón", "correcta": true},
+        {"texto": "Lo que entra por la boca", "correcta": false},
+        {"texto": "Las manos sucias", "correcta": false},
+        {"texto": "La comida impura", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿A qué región fue Jesús después de la confrontación?",
+      "respuestas": [
+        {"texto": "Tiro y Sidón", "correcta": true},
+        {"texto": "Samaria", "correcta": false},
+        {"texto": "Decápolis", "correcta": false},
+        {"texto": "Jerusalén", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué mujer buscó a Jesús en Tiro?",
+      "respuestas": [
+        {"texto": "Una mujer sirofenicia", "correcta": true},
+        {"texto": "La mujer samaritana", "correcta": false},
+        {"texto": "María Magdalena", "correcta": false},
+        {"texto": "La suegra de Pedro", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué tenía la hija de esta mujer?",
+      "respuestas": [
+        {"texto": "Un espíritu inmundo", "correcta": true},
+        {"texto": "Lepra", "correcta": false},
+        {"texto": "Fiebre", "correcta": false},
+        {"texto": "Parálisis", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Con qué comparó Jesús su misión inicial?",
+      "respuestas": [
+        {"texto": "Pan para los hijos", "correcta": true},
+        {"texto": "Luz para Israel", "correcta": false},
+        {"texto": "Agua para los sedientos", "correcta": false},
+        {"texto": "Salvación para los judíos", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué respondió la mujer sobre las migajas?",
+      "respuestas": [
+        {"texto": "Que los perritos comen bajo la mesa", "correcta": true},
+        {"texto": "Que las migajas son suficientes", "correcta": false},
+        {"texto": "Que no necesita migajas", "correcta": false},
+        {"texto": "Que prefiere el pan completo", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué encontró la mujer cuando regresó a su casa?",
+      "respuestas": [
+        {"texto": "A su hija sanada", "correcta": true},
+        {"texto": "A su hija dormida", "correcta": false},
+        {"texto": "A su hija todavía enferma", "correcta": false},
+        {"texto": "A su hija muerta", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué hizo Jesús con un sordo y tartamudo?",
+      "respuestas": [
+        {"texto": "Puso sus dedos en sus oídos y tocó su lengua", "correcta": true},
+        {"texto": "Le ordenó que se abrieran sus oídos", "correcta": false},
+        {"texto": "Unción con saliva y barro", "correcta": false},
+        {"texto": "Oración de fe", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué palabra dijo Jesús al sordo?",
+      "respuestas": [
+        {"texto": "Effatá", "correcta": true},
+        {"texto": "Levántate", "correcta": false},
+        {"texto": "Sé abierto", "correcta": false},
+        {"texto": "Queda sano", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué multiplicó Jesús en Decápolis?",
+      "respuestas": [
+        {"texto": "Siete panes y pocos pececillos", "correcta": true},
+        {"texto": "Cinco panes y dos peces", "correcta": false},
+        {"texto": "Doce panes", "correcta": false},
+        {"texto": "Pan y vino", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Cuántas cestas recogieron después?",
+      "respuestas": [
+        {"texto": "Siete", "correcta": true},
+        {"texto": "Doce", "correcta": false},
+        {"texto": "Cinco", "correcta": false},
+        {"texto": "Tres", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Cuántas personas alimentó Jesús esta vez?",
+      "respuestas": [
+        {"texto": "Cuatro mil", "correcta": true},
+        {"texto": "Cinco mil", "correcta": false},
+        {"texto": "Siete mil", "correcta": false},
+        {"texto": "Diez mil", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    }
+  ],
+  "Marcos 8": [
+    {
+      "pregunta": "¿Qué pidieron los fariseos a Jesús?",
+      "respuestas": [
+        {"texto": "Una señal del cielo", "correcta": true},
+        {"texto": "Que sanara a un ciego", "correcta": false},
+        {"texto": "Que explicara las Escrituras", "correcta": false},
+        {"texto": "Que demostrara su autoridad", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué les respondió Jesús?",
+      "respuestas": [
+        {"texto": "No se dará señal a esta generación", "correcta": true},
+        {"texto": "La señal de Jonás", "correcta": false},
+        {"texto": "Mirad las obras que hago", "correcta": false},
+        {"texto": "El cielo se oscurecerá", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿De qué advirtió Jesús a sus discípulos?",
+      "respuestas": [
+        {"texto": "De la levadura de los fariseos", "correcta": true},
+        {"texto": "De los soldados romanos", "correcta": false},
+        {"texto": "De los falsos profetas", "correcta": false},
+        {"texto": "Del hambre que vendría", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué pensaban los discípulos acerca de la levadura?",
+      "respuestas": [
+        {"texto": "Que era porque no tenían pan", "correcta": true},
+        {"texto": "Que era una parábola", "correcta": false},
+        {"texto": "Que se refería a la doctrina", "correcta": false},
+        {"texto": "Que hablaba de impureza", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Cuántas cestas recogieron en la primera multiplicación?",
+      "respuestas": [
+        {"texto": "Doce", "correcta": true},
+        {"texto": "Siete", "correcta": false},
+        {"texto": "Cinco", "correcta": false},
+        {"texto": "Tres", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Cuántas en la segunda?",
+      "respuestas": [
+        {"texto": "Siete", "correcta": true},
+        {"texto": "Doce", "correcta": false},
+        {"texto": "Cinco", "correcta": false},
+        {"texto": "Tres", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿En qué pueblo sanó Jesús a un ciego?",
+      "respuestas": [
+        {"texto": "Betsaida", "correcta": true},
+        {"texto": "Capernaúm", "correcta": false},
+        {"texto": "Jericó", "correcta": false},
+        {"texto": "Nazaret", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Cómo sanó Jesús al ciego?",
+      "respuestas": [
+        {"texto": "Escupió en sus ojos y puso las manos", "correcta": true},
+        {"texto": "Dijo 'Sé abierto'", "correcta": false},
+        {"texto": "Hizo lodo con saliva", "correcta": false},
+        {"texto": "Ordenó que viera", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué preguntó Jesús en Cesarea de Filipo?",
+      "respuestas": [
+        {"texto": "¿Quién dicen los hombres que soy yo?", "correcta": true},
+        {"texto": "¿Creen ustedes que soy el Mesías?", "correcta": false},
+        {"texto": "¿Quién dicen que es el Hijo del Hombre?", "correcta": false},
+        {"texto": "¿Saben ustedes quién soy?", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué respondió Pedro?",
+      "respuestas": [
+        {"texto": "Tú eres el Cristo", "correcta": true},
+        {"texto": "Tú eres el Hijo de Dios", "correcta": false},
+        {"texto": "Tú eres el Mesías prometido", "correcta": false},
+        {"texto": "Tú eres el Rey de Israel", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué les mandó Jesús que no dijeran?",
+      "respuestas": [
+        {"texto": "Que él era el Cristo", "correcta": true},
+        {"texto": "Que hacía milagros", "correcta": false},
+        {"texto": "Que perdonaba pecados", "correcta": false},
+        {"texto": "Que era Hijo de David", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué comenzó Jesús a enseñar sobre el Hijo del Hombre?",
+      "respuestas": [
+        {"texto": "Que debía padecer y ser muerto", "correcta": true},
+        {"texto": "Que establecería su reino", "correcta": false},
+        {"texto": "Que juzgaría a las naciones", "correcta": false},
+        {"texto": "Que ascendería al cielo", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Cómo reaccionó Pedro ante esto?",
+      "respuestas": [
+        {"texto": "Le reprendió", "correcta": true},
+        {"texto": "Se entristeció", "correcta": false},
+        {"texto": "No entendió", "correcta": false},
+        {"texto": "Preguntó por qué", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué dijo Jesús a Pedro?",
+      "respuestas": [
+        {"texto": "¡Quítate de delante de mí, Satanás!", "correcta": true},
+        {"texto": "No entiendes las cosas de Dios", "correcta": false},
+        {"texto": "Tú piensas como los hombres", "correcta": false},
+        {"texto": "Serás llamado piedra de tropiezo", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué condición puso Jesús para seguirle?",
+      "respuestas": [
+        {"texto": "Negarse a sí mismo, tomar su cruz", "correcta": true},
+        {"texto": "Vender todas sus posesiones", "correcta": false},
+        {"texto": "Dejar familia y casa", "correcta": false},
+        {"texto": "Guardar todos los mandamientos", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    }
+  ],
+  "Marcos 9": [
+    {
+      "pregunta": "¿Qué prometió Jesús a algunos discípulos?",
+      "respuestas": [
+        {"texto": "Ver el reino de Dios venido con poder", "correcta": true},
+        {"texto": "Sentarse a su derecha e izquierda", "correcta": false},
+        {"texto": "Recibir autoridad sobre demonios", "correcta": false},
+        {"texto": "No morir hasta ver su venida", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿A quiénes llevó Jesús al monte alto?",
+      "respuestas": [
+        {"texto": "Pedro, Jacobo y Juan", "correcta": true},
+        {"texto": "Pedro, Andrés y Juan", "correcta": false},
+        {"texto": "Los doce apóstoles", "correcta": false},
+        {"texto": "Pedro y Juan", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Quiénes se aparecieron hablando con Jesús?",
+      "respuestas": [
+        {"texto": "Elías y Moisés", "correcta": true},
+        {"texto": "Elías y Enoc", "correcta": false},
+        {"texto": "Abraham e Isaac", "correcta": false},
+        {"texto": "David y Salomón", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué propuso Pedro hacer en el monte?",
+      "respuestas": [
+        {"texto": "Tres enramadas", "correcta": true},
+        {"texto": "Un altar", "correcta": false},
+        {"texto": "Una tienda", "correcta": false},
+        {"texto": "Un monumento", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué dijo la voz desde la nube?",
+      "respuestas": [
+        {"texto": "Este es mi Hijo amado, a él oíd", "correcta": true},
+        {"texto": "Este es mi Elegido", "correcta": false},
+        {"texto": "Yo soy el que soy", "correcta": false},
+        {"texto": "Gloria a Dios en las alturas", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué mandó Jesús no decir hasta después de su resurrección?",
+      "respuestas": [
+        {"texto": "Lo que habían visto", "correcta": true},
+        {"texto": "Que él era el Cristo", "correcta": false},
+        {"texto": "Que había transfigurado", "correcta": false},
+        {"texto": "Que habló con Moisés y Elías", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué discutían los escribas con los discípulos?",
+      "respuestas": [
+        {"texto": "Sobre el demonio que no podían echar", "correcta": true},
+        {"texto": "Sobre la ley", "correcta": false},
+        {"texto": "Sobre la resurrección", "correcta": false},
+        {"texto": "Sobre el ayuno", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué tenía el muchacho endemoniado?",
+      "respuestas": [
+        {"texto": "Un espíritu mudo", "correcta": true},
+        {"texto": "Un espíritu de impureza", "correcta": false},
+        {"texto": "Un espíritu de enfermedad", "correcta": false},
+        {"texto": "Un espíritu de mentira", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué hacía el espíritu al muchacho?",
+      "respuestas": [
+        {"texto": "Lo echaba en el fuego y en el agua", "correcta": true},
+        {"texto": "Lo hacía gritar", "correcta": false},
+        {"texto": "Lo hacía correr desnudo", "correcta": false},
+        {"texto": "Lo hacía golpearse", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué dijo Jesús sobre la generación incrédula?",
+      "respuestas": [
+        {"texto": "¿Hasta cuándo he de estar con vosotros?", "correcta": true},
+        {"texto": "No tienen fe", "correcta": false},
+        {"texto": "Esta generación no tendrá señal", "correcta": false},
+        {"texto": "Vuestra fe es poca", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué es necesario para echar este tipo de demonio?",
+      "respuestas": [
+        {"texto": "Oración", "correcta": true},
+        {"texto": "Ayuno", "correcta": false},
+        {"texto": "Fe como grano de mostaza", "correcta": false},
+        {"texto": "Autoridad apostólica", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué enseñaba Jesús sobre su entrega?",
+      "respuestas": [
+        {"texto": "Que el Hijo del Hombre sería entregado", "correcta": true},
+        {"texto": "Que sería crucificado", "correcta": false},
+        {"texto": "Que resucitaría al tercer día", "correcta": false},
+        {"texto": "Que sufriría mucho", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué discutían los discípulos en el camino?",
+      "respuestas": [
+        {"texto": "Quién era el mayor", "correcta": true},
+        {"texto": "Quién se sentaría a su lado", "correcta": false},
+        {"texto": "Quién sería el primero", "correcta": false},
+        {"texto": "Quién recibiría más autoridad", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué dijo Jesús sobre el que quiere ser primero?",
+      "respuestas": [
+        {"texto": "Será el último de todos", "correcta": true},
+        {"texto": "Debe servir a todos", "correcta": false},
+        {"texto": "Será siervo de todos", "correcta": false},
+        {"texto": "No lo logrará", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿A quién puso Jesús en medio como ejemplo?",
+      "respuestas": [
+        {"texto": "A un niño", "correcta": true},
+        {"texto": "A un pobre", "correcta": false},
+        {"texto": "A un enfermo", "correcta": false},
+        {"texto": "A un anciano", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    }
+  ],
+  "Marcos 10": [
+    {
+      "pregunta": "¿Qué preguntó el hombre rico a Jesús?",
+      "respuestas": [
+        {"texto": "¿Qué haré para heredar la vida eterna?", "correcta": true},
+        {"texto": "¿Cómo puedo ser salvo?", "correcta": false},
+        {"texto": "¿Qué debo hacer para agradar a Dios?", "correcta": false},
+        {"texto": "¿Cuál es el mandamiento más importante?", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué le faltaba al hombre rico?",
+      "respuestas": [
+        {"texto": "Vender lo que tenía y dar a los pobres", "correcta": true},
+        {"texto": "Fe", "correcta": false},
+        {"texto": "Amor al prójimo", "correcta": false},
+        {"texto": "Obediencia completa", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué dijo Jesús sobre los ricos y el reino?",
+      "respuestas": [
+        {"texto": "Es más fácil que un camello pase por el ojo de una aguja", "correcta": true},
+        {"texto": "Los ricos no entrarán", "correcta": false},
+        {"texto": "Deben dar la mitad de sus bienes", "correcta": false},
+        {"texto": "Es imposible para ellos", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué pidieron Santiago y Juan?",
+      "respuestas": [
+        {"texto": "Sentarse a su derecha e izquierda en su gloria", "correcta": true},
+        {"texto": "Ser los primeros en el reino", "correcta": false},
+        {"texto": "Recibir autoridad sobre los demás", "correcta": false},
+        {"texto": "Ver su gloria", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué dijo Jesús sobre beber su copa?",
+      "respuestas": [
+        {"texto": "Beberían la copa que él bebiera", "correcta": true},
+        {"texto": "No podrían beberla", "correcta": false},
+        {"texto": "La copa era de sufrimiento", "correcta": false},
+        {"texto": "Era para los elegidos", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Quién quería ser grande según Jesús?",
+      "respuestas": [
+        {"texto": "Debe ser siervo de todos", "correcta": true},
+        {"texto": "Debe humillarse", "correcta": false},
+        {"texto": "Debe obedecer", "correcta": false},
+        {"texto": "Debe renunciar a todo", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué gritaba el ciego Bartimeo?",
+      "respuestas": [
+        {"texto": "Jesús, Hijo de David, ten misericordia de mí", "correcta": true},
+        {"texto": "Señor, sálvame", "correcta": false},
+        {"texto": "Jesús, sana mi ceguera", "correcta": false},
+        {"texto": "Hijo de David, ten piedad", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué hizo Bartimeo después de ser sanado?",
+      "respuestas": [
+        {"texto": "Siguió a Jesús en el camino", "correcta": true},
+        {"texto": "Se fue a su casa", "correcta": false},
+        {"texto": "Contó a todos el milagro", "correcta": false},
+        {"texto": "Dio gracias en el templo", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Dónde ocurrió la sanidad de Bartimeo?",
+      "respuestas": [
+        {"texto": "Jericó", "correcta": true},
+        {"texto": "Jerusalén", "correcta": false},
+        {"texto": "Betania", "correcta": false},
+        {"texto": "Betfagé", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué profecía mencionó Jesús acerca de su muerte?",
+      "respuestas": [
+        {"texto": "Será entregado, condenado, escupido, azotado y muerto", "correcta": true},
+        {"texto": "Morirá por crucifixión", "correcta": false},
+        {"texto": "Resucitará al tercer día", "correcta": false},
+        {"texto": "Cumplirá las Escrituras", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué pidieron los hijos de Zebedeo?",
+      "respuestas": [
+        {"texto": "Sentarse a su derecha e izquierda en su gloria", "correcta": true},
+        {"texto": "Ser sus principales discípulos", "correcta": false},
+        {"texto": "Recibir poder sobre los demonios", "correcta": false},
+        {"texto": "Ver su transfiguración", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué no sabían lo que pedían?",
+      "respuestas": [
+        {"texto": "Santiago y Juan", "correcta": true},
+        {"texto": "Pedro y Andrés", "correcta": false},
+        {"texto": "Todos los discípulos", "correcta": false},
+        {"texto": "Los fariseos", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué es el rescate por muchos?",
+      "respuestas": [
+        {"texto": "Su vida", "correcta": true},
+        {"texto": "Su sangre", "correcta": false},
+        {"texto": "Su muerte", "correcta": false},
+        {"texto": "Su sacrificio", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Quién se enojó con Santiago y Juan?",
+      "respuestas": [
+        {"texto": "Los otros diez", "correcta": true},
+        {"texto": "Pedro", "correcta": false},
+        {"texto": "Los fariseos", "correcta": false},
+        {"texto": "La multitud", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué vino Jesús a hacer según él mismo?",
+      "respuestas": [
+        {"texto": "A servir y dar su vida", "correcta": true},
+        {"texto": "A salvar lo perdido", "correcta": false},
+        {"texto": "A cumplir la ley", "correcta": false},
+        {"texto": "A buscar y salvar", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    }
+  ],
+  "Marcos 11": [
+    {
+      "pregunta": "¿Qué envió Jesús a buscar a la aldea?",
+      "respuestas": [
+        {"texto": "Un pollino", "correcta": true},
+        {"texto": "Un cordero", "correcta": false},
+        {"texto": "Una habitación", "correcta": false},
+        {"texto": "Pan y vino", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué gritaba la multitud?",
+      "respuestas": [
+        {"texto": "¡Hosanna! ¡Bendito el que viene!", "correcta": true},
+        {"texto": "¡Viva el Rey de Israel!", "correcta": false},
+        {"texto": "¡Salva ahora, Hijo de David!", "correcta": false},
+        {"texto": "¡Bendito el Reino de nuestro padre David!", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué hizo Jesús en el templo?",
+      "respuestas": [
+        {"texto": "Echó fuera a los que compraban y vendían", "correcta": true},
+        {"texto": "Enseñó con autoridad", "correcta": false},
+        {"texto": "Sanó a ciegos y cojos", "correcta": false},
+        {"texto": "Volcó las mesas de los cambistas", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué dijo Jesús sobre el templo?",
+      "respuestas": [
+        {"texto": "Mi casa será llamada casa de oración", "correcta": true},
+        {"texto": "Esta casa será destruida", "correcta": false},
+        {"texto": "No quedará piedra sobre piedra", "correcta": false},
+        {"texto": "Es un lugar santo", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué vio Jesús en la higuera?",
+      "respuestas": [
+        {"texto": "Nada sino hojas", "correcta": true},
+        {"texto": "Higos verdes", "correcta": false},
+        {"texto": "Higos maduros", "correcta": false},
+        {"texto": "Flores pero no fruto", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué le dijo a la higuera?",
+      "respuestas": [
+        {"texto": "Nunca más coma nadie fruto de ti", "correcta": true},
+        {"texto": "Sé seca", "correcta": false},
+        {"texto": "No des fruto otra vez", "correcta": false},
+        {"texto": "Maldita seas", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué preguntaron los líderes sobre la autoridad de Jesús?",
+      "respuestas": [
+        {"texto": "¿Con qué autoridad haces estas cosas?", "correcta": true},
+        {"texto": "¿Quién te dio esta autoridad?", "correcta": false},
+        {"texto": "¿Eres el Cristo?", "correcta": false},
+        {"texto": "¿Por qué no guardas la tradición?", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué pregunta hizo Jesús en respuesta?",
+      "respuestas": [
+        {"texto": "El bautismo de Juan, ¿era del cielo o de los hombres?", "correcta": true},
+        {"texto": "¿Quién es el dueño de la viña?", "correcta": false},
+        {"texto": "¿Quién es mi madre y mis hermanos?", "correcta": false},
+        {"texto": "¿Qué pensáis del Cristo?", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Por qué no respondieron los líderes?",
+      "respuestas": [
+        {"texto": "Temían al pueblo", "correcta": true},
+        {"texto": "No sabían la respuesta", "correcta": false},
+        {"texto": "Eran hipócritas", "correcta": false},
+        {"texto": "Reconocieron su error", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué parábola dijo sobre los labradores malvados?",
+      "respuestas": [
+        {"texto": "La viña arrendada a labradores", "correcta": true},
+        {"texto": "El hijo pródigo", "correcta": false},
+        {"texto": "Las diez vírgenes", "correcta": false},
+        {"texto": "El buen samaritano", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué hicieron los labradores con el hijo?",
+      "respuestas": [
+        {"texto": "Le mataron", "correcta": true},
+        {"texto": "Le echaron fuera", "correcta": false},
+        {"texto": "Le apedrearon", "correcta": false},
+        {"texto": "Le hirieron", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué pregunta hizo Jesús sobre la piedra?",
+      "respuestas": [
+        {"texto": "¿No habéis leído esta escritura?", "correcta": true},
+        {"texto": "¿Qué significa esta parábola?", "correcta": false},
+        {"texto": "¿Quién es el dueño de la viña?", "correcta": false},
+        {"texto": "¿Qué hará el señor de la viña?", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué dijo Jesús sobre la piedra?",
+      "respuestas": [
+        {"texto": "La piedra que desecharon los edificadores", "correcta": true},
+        {"texto": "Será piedra de tropiezo", "correcta": false},
+        {"texto": "Nadie puede moverla", "correcta": false},
+        {"texto": "Es fundamento seguro", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué entendieron los fariseos sobre la parábola?",
+      "respuestas": [
+        {"texto": "Que hablaba contra ellos", "correcta": true},
+        {"texto": "Que era sobre el reino", "correcta": false},
+        {"texto": "Que se refería a Jesús", "correcta": false},
+        {"texto": "Que era una advertencia", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué querían hacer con Jesús?",
+      "respuestas": [
+        {"texto": "Prenderle", "correcta": true},
+        {"texto": "Matarle", "correcta": false},
+        {"texto": "Echarle fuera", "correcta": false},
+        {"texto": "Desacreditarle", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    }
+  ],
+  "Marcos 12": [
+    {
+      "pregunta": "¿Qué parábola dijo sobre la viña?",
+      "respuestas": [
+        {"texto": "Los labradores malvados", "correcta": true},
+        {"texto": "La higuera estéril", "correcta": false},
+        {"texto": "Los dos hijos", "correcta": false},
+        {"texto": "Las bodas del hijo del rey", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué preguntaron sobre el tributo?",
+      "respuestas": [
+        {"texto": "¿Es lícito dar tributo a César?", "correcta": true},
+        {"texto": "¿Quién tiene autoridad para cobrar?", "correcta": false},
+        {"texto": "¿Debemos pagar impuestos?", "correcta": false},
+        {"texto": "¿Es correcto servir a dos señores?", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué mostró Jesús?",
+      "respuestas": [
+        {"texto": "Un denario", "correcta": true},
+        {"texto": "Un siclo", "correcta": false},
+        {"texto": "Una moneda de oro", "correcta": false},
+        {"texto": "Un talento", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué respondió sobre el tributo?",
+      "respuestas": [
+        {"texto": "Dad a César lo que es de César", "correcta": true},
+        {"texto": "No paguéis a nadie", "correcta": false},
+        {"texto": "Solo a Dios", "correcta": false},
+        {"texto": "Es obligación", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué preguntaron los saduceos?",
+      "respuestas": [
+        {"texto": "Sobre la resurrección", "correcta": true},
+        {"texto": "Sobre el matrimonio", "correcta": false},
+        {"texto": "Sobre la ley del levirato", "correcta": false},
+        {"texto": "Sobre la vida eterna", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué ejemplo usaron?",
+      "respuestas": [
+        {"texto": "La mujer con siete maridos", "correcta": true},
+        {"texto": "Los hermanos que mueren", "correcta": false},
+        {"texto": "La viuda que se casa", "correcta": false},
+        {"texto": "La resurrección de Lázaro", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué dijo Jesús sobre la resurrección?",
+      "respuestas": [
+        {"texto": "No se casan ni se dan en casamiento", "correcta": true},
+        {"texto": "Serán como ángeles", "correcta": false},
+        {"texto": "No hay matrimonio", "correcta": false},
+        {"texto": "Son hijos de Dios", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué mandamiento es el primero?",
+      "respuestas": [
+        {"texto": "Amarás al Señor tu Dios", "correcta": true},
+        {"texto": "No tendrás dioses ajenos", "correcta": false},
+        {"texto": "Amarás a tu prójimo", "correcta": false},
+        {"texto": "Santificarás el sábado", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Cuál es el segundo?",
+      "respuestas": [
+        {"texto": "Amarás a tu prójimo", "correcta": true},
+        {"texto": "No matarás", "correcta": false},
+        {"texto": "No adulterarás", "correcta": false},
+        {"texto": "Honrarás a tu padre y madre", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué preguntó Jesús sobre el Cristo?",
+      "respuestas": [
+        {"texto": "¿Cómo dicen que es hijo de David?", "correcta": true},
+        {"texto": "¿Quién es el Cristo?", "correcta": false},
+        {"texto": "¿De quién es hijo?", "correcta": false},
+        {"texto": "¿Dónde nacerá?", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué advirtió Jesús sobre los escribas?",
+      "respuestas": [
+        {"texto": "Que devoran las casas de las viudas", "correcta": true},
+        {"texto": "Que son hipócritas", "correcta": false},
+        {"texto": "Que aman los primeros asientos", "correcta": false},
+        {"texto": "Que hacen largas oraciones", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué elogió Jesús de la viuda?",
+      "respuestas": [
+        {"texto": "Echó todo lo que tenía", "correcta": true},
+        {"texto": "Dio más que todos", "correcta": false},
+        {"texto": "Su fe", "correcta": false},
+        {"texto": "Su sacrificio", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué predijo Jesús sobre el templo?",
+      "respuestas": [
+        {"texto": "No quedará piedra sobre piedra", "correcta": true},
+        {"texto": "Será destruido", "correcta": false},
+        {"texto": "Quedará desolado", "correcta": false},
+        {"texto": "Será profanado", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué preguntaron los discípulos?",
+      "respuestas": [
+        {"texto": "¿Cuándo serán estas cosas?", "correcta": true},
+        {"texto": "¿Qué señal habrá?", "correcta": false},
+        {"texto": "¿Cómo sabremos?", "correcta": false},
+        {"texto": "¿Qué debemos hacer?", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué dijo Jesús sobre el fin?",
+      "respuestas": [
+        {"texto": "El que persevere hasta el fin será salvo", "correcta": true},
+        {"texto": "Nadie sabe el día ni la hora", "correcta": false},
+        {"texto": "Velad y orad", "correcta": false},
+        {"texto": "Estad preparados", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    }
+  ],
+  "Marcos 13": [
+    {
+      "pregunta": "¿Qué predijo Jesús sobre el templo?",
+      "respuestas": [
+        {"texto": "No quedará piedra sobre piedra", "correcta": true},
+        {"texto": "Será destruido por ejércitos", "correcta": false},
+        {"texto": "Quedará abandonado", "correcta": false},
+        {"texto": "Será reconstruido", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué señales habrá antes del fin?",
+      "respuestas": [
+        {"texto": "Guerras, rumores de guerras, terremotos", "correcta": true},
+        {"texto": "Señales en el sol y la luna", "correcta": false},
+        {"texto": "La abominación desoladora", "correcta": false},
+        {"texto": "Falsos cristos", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué debe hacer el que esté en Judea?",
+      "respuestas": [
+        {"texto": "Huir a los montes", "correcta": true},
+        {"texto": "Esconderse", "correcta": false},
+        {"texto": "Quedarse en casa", "correcta": false},
+        {"texto": "Refugiarse en el templo", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué será acortado por causa de los escogidos?",
+      "respuestas": [
+        {"texto": " aquellos días", "correcta": true},
+        {"texto": "El sufrimiento", "correcta": false},
+        {"texto": "La tribulación", "correcta": false},
+        {"texto": "La prueba", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué señal habrá en el cielo?",
+      "respuestas": [
+        {"texto": "El sol se oscurecerá", "correcta": true},
+        {"texto": "Estrellas caerán", "correcta": false},
+        {"texto": "Habrá eclipse", "correcta": false},
+        {"texto": "Aparecerá la cruz", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué verán venir?",
+      "respuestas": [
+        {"texto": "Al Hijo del Hombre en las nubes", "correcta": true},
+        {"texto": "Ejércitos de ángeles", "correcta": false},
+        {"texto": "La nueva Jerusalén", "correcta": false},
+        {"texto": "El fin del mundo", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué parábola dijo sobre la higuera?",
+      "respuestas": [
+        {"texto": "Cuando veáis que brotan sus hojas", "correcta": true},
+        {"texto": "La higuera estéril", "correcta": false},
+        {"texto": "El hijo en la higuera", "correcta": false},
+        {"texto": "El labrador y la higuera", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué generación no pasará?",
+      "respuestas": [
+        {"texto": "Esta generación", "correcta": true},
+        {"texto": "La generación del fin", "correcta": false},
+        {"texto": "La que vea estas cosas", "correcta": false},
+        {"texto": "Ninguna generación", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué no sabe nadie?",
+      "respuestas": [
+        {"texto": "El día ni la hora", "correcta": true},
+        {"texto": "Cuándo volveré", "correcta": false},
+        {"texto": "El momento preciso", "correcta": false},
+        {"texto": "La señal final", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿A quién comparó Jesús?",
+      "respuestas": [
+        {"texto": "Al hombre que se fue lejos", "correcta": true},
+        {"texto": "Al mayordomo fiel", "correcta": false},
+        {"texto": "Al esposo que viene", "correcta": false},
+        {"texto": "Al ladrón en la noche", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué debe hacer el portero?",
+      "respuestas": [
+        {"texto": "Velar", "correcta": true},
+        {"texto": "Estar preparado", "correcta": false},
+        {"texto": "Mantener la lámpara encendida", "correcta": false},
+        {"texto": "Avisar a los demás", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué repitió Jesús?",
+      "respuestas": [
+        {"texto": "Velad", "correcta": true},
+        {"texto": "Orad", "correcta": false},
+        {"texto": "Estad preparados", "correcta": false},
+        {"texto": "No seáis hallados dormidos", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Dónde enseñaba Jesús?",
+      "respuestas": [
+        {"texto": "En el monte de los Olivos", "correcta": true},
+        {"texto": "En el templo", "correcta": false},
+        {"texto": "En Betania", "correcta": false},
+        {"texto": "En el aposento alto", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué harán los discípulos?",
+      "respuestas": [
+        {"texto": "Anunciarán el evangelio", "correcta": true},
+        {"texto": "Sufrirán persecución", "correcta": false},
+        {"texto": "Serán llevados ante gobernantes", "correcta": false},
+        {"texto": "Hablarán lo que el Espíritu les diga", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué no debe hacer el que lee?",
+      "respuestas": [
+        {"texto": "Entender", "correcta": true},
+        {"texto": "Ignorar", "correcta": false},
+        {"texto": "Dudar", "correcta": false},
+        {"texto": "Olvidar", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    }
+  ],
+  "Marcos 14": [
+    {
+      "pregunta": "¿Qué querían hacer los líderes?",
+      "respuestas": [
+        {"texto": "Prender a Jesús con engaño", "correcta": true},
+        {"texto": "Matarle", "correcta": false},
+        {"texto": "Arrestarle públicamente", "correcta": false},
+        {"texto": "Desacreditarle", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Dónde estaba Jesús?",
+      "respuestas": [
+        {"texto": "En Betania", "correcta": true},
+        {"texto": "En Jerusalén", "correcta": false},
+        {"texto": "En el monte de los Olivos", "correcta": false},
+        {"texto": "En el aposento alto", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué hizo la mujer?",
+      "respuestas": [
+        {"texto": "Derramó perfume sobre Jesús", "correcta": true},
+        {"texto": "Lavó sus pies", "correcta": false},
+        {"texto": "Ungió su cabeza", "correcta": false},
+        {"texto": "Le sirvió comida", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué valor tenía el perfume?",
+      "respuestas": [
+        {"texto": "Más de trescientos denarios", "correcta": true},
+        {"texto": "Cien denarios", "correcta": false},
+        {"texto": "Quinientos denarios", "correcta": false},
+        {"texto": "Un talento", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué dijo Jesús?",
+      "respuestas": [
+        {"texto": "Para mi sepultura ha guardado esto", "correcta": true},
+        {"texto": "Los pobres siempre tendréis", "correcta": false},
+        {"texto": "Ha hecho lo que podía", "correcta": false},
+        {"texto": "Dondequiera se predique se hablará de esto", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Quién fue a los sacerdotes?",
+      "respuestas": [
+        {"texto": "Judas Iscariote", "correcta": true},
+        {"texto": "Caifás", "correcta": false},
+        {"texto": "Anás", "correcta": false},
+        {"texto": "Un siervo del sumo sacerdote", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué prometieron darle?",
+      "respuestas": [
+        {"texto": "Dinero", "correcta": true},
+        {"texto": "Treinta monedas de plata", "correcta": false},
+        {"texto": "Poder", "correcta": false},
+        {"texto": "Protección", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué prepararon para la Pascua?",
+      "respuestas": [
+        {"texto": "El aposento alto", "correcta": true},
+        {"texto": "El cordero", "correcta": false},
+        {"texto": "Las hierbas amargas", "correcta": false},
+        {"texto": "El pan sin levadura", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué dijo Jesús sobre el que le entregaría?",
+      "respuestas": [
+        {"texto": "Uno de los doce", "correcta": true},
+        {"texto": "El que moja conmigo", "correcta": false},
+        {"texto": "Mejor le fuera no haber nacido", "correcta": false},
+        {"texto": "Ay de aquel hombre", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué instituyó Jesús?",
+      "respuestas": [
+        {"texto": "La Santa Cena", "correcta": true},
+        {"texto": "El bautismo", "correcta": false},
+        {"texto": "El lavamiento de pies", "correcta": false},
+        {"texto": "La comunión", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué representaba el pan?",
+      "respuestas": [
+        {"texto": "Su cuerpo", "correcta": true},
+        {"texto": "Su vida", "correcta": false},
+        {"texto": "El sacrificio", "correcta": false},
+        {"texto": "La palabra", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué representaba el vino?",
+      "respuestas": [
+        {"texto": "Su sangre", "correcta": true},
+        {"texto": "El nuevo pacto", "correcta": false},
+        {"texto": "La redención", "correcta": false},
+        {"texto": "La alegría del reino", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Dónde fue después?",
+      "respuestas": [
+        {"texto": "Al monte de los Olivos", "correcta": true},
+        {"texto": "Al huerto de Getsemaní", "correcta": false},
+        {"texto": "A Betania", "correcta": false},
+        {"texto": "Al valle de Cedrón", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué profetizó Jesús?",
+      "respuestas": [
+        {"texto": "Todos os escandalizaréis", "correcta": true},
+        {"texto": "Pedro me negará", "correcta": false},
+        {"texto": "Me dejaréis solo", "correcta": false},
+        {"texto": "Huiréis", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué dijo Pedro?",
+      "respuestas": [
+        {"texto": "Aunque todos, yo no", "correcta": true},
+        {"texto": "No te negaré", "correcta": false},
+        {"texto": "Estoy preparado", "correcta": false},
+        {"texto": "Iré contigo a la muerte", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    }
+  ],
+  "Marcos 15": [
+    {
+      "pregunta": "¿A quién llevaron a Jesús?",
+      "respuestas": [
+        {"texto": "A Pilato", "correcta": true},
+        {"texto": "A Herodes", "correcta": false},
+        {"texto": "A Caifás", "correcta": false},
+        {"texto": "Al sanedrín", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué preguntó Pilato?",
+      "respuestas": [
+        {"texto": "¿Eres tú el Rey de los judíos?", "correcta": true},
+        {"texto": "¿Qué has hecho?", "correcta": false},
+        {"texto": "¿Por qué te acusan?", "correcta": false},
+        {"texto": "¿Eres el Cristo?", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué hizo Pilato?",
+      "respuestas": [
+        {"texto": "Lo entregó para ser crucificado", "correcta": true},
+        {"texto": "Lo azotó", "correcta": false},
+        {"texto": "Lo envió a Herodes", "correcta": false},
+        {"texto": "Lo liberó", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿A quién soltó?",
+      "respuestas": [
+        {"texto": "A Barrabás", "correcta": true},
+        {"texto": "A ningún prisionero", "correcta": false},
+        {"texto": "A otro criminal", "correcta": false},
+        {"texto": "A los rebeldes", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué hicieron los soldados?",
+      "respuestas": [
+        {"texto": "Le escarnecieron", "correcta": true},
+        {"texto": "Le azotaron", "correcta": false},
+        {"texto": "Le vistieron de púrpura", "correcta": false},
+        {"texto": "Le pusieron corona de espinas", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Quién llevó la cruz?",
+      "respuestas": [
+        {"texto": "Simón de Cirene", "correcta": true},
+        {"texto": "Jesús", "correcta": false},
+        {"texto": "Los soldados", "correcta": false},
+        {"texto": "Nadie", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Dónde crucificaron a Jesús?",
+      "respuestas": [
+        {"texto": "Gólgota", "correcta": true},
+        {"texto": "Calvario", "correcta": false},
+        {"texto": "Monte de los Olivos", "correcta": false},
+        {"texto": "Fuera de la ciudad", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué hora era?",
+      "respuestas": [
+        {"texto": "La tercera hora", "correcta": true},
+        {"texto": "La sexta hora", "correcta": false},
+        {"texto": "La novena hora", "correcta": false},
+        {"texto": "Mediodía", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué escribió Pilato?",
+      "respuestas": [
+        {"texto": "El Rey de los judíos", "correcta": true},
+        {"texto": "Jesús Nazareno", "correcta": false},
+        {"texto": "Este es el Rey", "correcta": false},
+        {"texto": "INRI", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué repartieron?",
+      "respuestas": [
+        {"texto": "Sus vestiduras", "correcta": true},
+        {"texto": "Sus bienes", "correcta": false},
+        {"texto": "Su túnica", "correcta": false},
+        {"texto": "Su manto", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué hora se oscureció?",
+      "respuestas": [
+        {"texto": "La sexta hora", "correcta": true},
+        {"texto": "La tercera hora", "correcta": false},
+        {"texto": "La novena hora", "correcta": false},
+        {"texto": "La hora décima", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué gritó Jesús?",
+      "respuestas": [
+        {"texto": "Dios mío, Dios mío, ¿por qué me has desamparado?", "correcta": true},
+        {"texto": "Consumado es", "correcta": false},
+        {"texto": "Padre, en tus manos encomiendo mi espíritu", "correcta": false},
+        {"texto": "Tengo sed", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué rasgó el velo?",
+      "respuestas": [
+        {"texto": "De arriba abajo", "correcta": true},
+        {"texto": "En dos partes", "correcta": false},
+        {"texto": "De lado a lado", "correcta": false},
+        {"texto": "Completamente", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué dijo el centurión?",
+      "respuestas": [
+        {"texto": "Verdaderamente este hombre era Hijo de Dios", "correcta": true},
+        {"texto": "Este era un justo", "correcta": false},
+        {"texto": "Inocente era este hombre", "correcta": false},
+        {"texto": "Grande era este profeta", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Quién pidió el cuerpo?",
+      "respuestas": [
+        {"texto": "José de Arimatea", "correcta": true},
+        {"texto": "Nicodemo", "correcta": false},
+        {"texto": "Las mujeres", "correcta": false},
+        {"texto": "Los discípulos", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    }
+  ],
+  "Marcos 16": [
+    {
+      "pregunta": "¿Quién fue al sepulcro?",
+      "respuestas": [
+        {"texto": "María Magdalena, María madre de Jacobo, y Salomé", "correcta": true},
+        {"texto": "Solo María Magdalena", "correcta": false},
+        {"texto": "Pedro y Juan", "correcta": false},
+        {"texto": "Las discípulas", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué preocupación tenían?",
+      "respuestas": [
+        {"texto": "Quién les quitaría la piedra", "correcta": true},
+        {"texto": "Si encontrarían el cuerpo", "correcta": false},
+        {"texto": "Si los guardias las dejarían", "correcta": false},
+        {"texto": "Cómo entrarían", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué vieron?",
+      "respuestas": [
+        {"texto": "La piedra removida", "correcta": true},
+        {"texto": "Un ángel", "correcta": false},
+        {"texto": "El sepulcro vacío", "correcta": false},
+        {"texto": "Jesús resucitado", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Quién estaba dentro?",
+      "respuestas": [
+        {"texto": "Un joven vestido de blanco", "correcta": true},
+        {"texto": "Dos ángeles", "correcta": false},
+        {"texto": "El cuerpo de Jesús", "correcta": false},
+        {"texto": "Nadie", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué dijo el joven?",
+      "respuestas": [
+        {"texto": "Buscáis a Jesús nazareno, ha resucitado", "correcta": true},
+        {"texto": "No está aquí, ha resucitado", "correcta": false},
+        {"texto": "Id, decid a sus discípulos", "correcta": false},
+        {"texto": "No temáis", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué reacción tuvieron?",
+      "respuestas": [
+        {"texto": "Huyeron temblando", "correcta": true},
+        {"texto": "Se alegraron", "correcta": false},
+        {"texto": "Fueron a contar", "correcta": false},
+        {"texto": "Dudaron", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿A quién apareció primero?",
+      "respuestas": [
+        {"texto": "María Magdalena", "correcta": true},
+        {"texto": "Pedro", "correcta": false},
+        {"texto": "Los discípulos", "correcta": false},
+        {"texto": "Las mujeres", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué hicieron los discípulos?",
+      "respuestas": [
+        {"texto": "No creyeron", "correcta": true},
+        {"texto": "Se alegraron", "correcta": false},
+        {"texto": "Fueron al sepulcro", "correcta": false},
+        {"texto": "Dudaron", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿A quiénes apareció después?",
+      "respuestas": [
+        {"texto": "A dos que iban al campo", "correcta": true},
+        {"texto": "A los once", "correcta": false},
+        {"texto": "A Tomás", "correcta": false},
+        {"texto": "A más de quinientos", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué encargo final dio?",
+      "respuestas": [
+        {"texto": "Id por todo el mundo y predicad el evangelio", "correcta": true},
+        {"texto": "Haced discípulos", "correcta": false},
+        {"texto": "Enseñad todas las cosas", "correcta": false},
+        {"texto": "Bautizad", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué señales seguirían?",
+      "respuestas": [
+        {"texto": "Echar demonios, hablar nuevas lenguas", "correcta": true},
+        {"texto": "Sanar enfermos", "correcta": false},
+        {"texto": "Profetizar", "correcta": false},
+        {"texto": "Hacer milagros", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Dónde fue recibido?",
+      "respuestas": [
+        {"texto": "En el cielo", "correcta": true},
+        {"texto": "A la diestra de Dios", "correcta": false},
+        {"texto": "En las alturas", "correcta": false},
+        {"texto": "En gloria", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué hicieron los discípulos?",
+      "respuestas": [
+        {"texto": "Salieron y predicaron", "correcta": true},
+        {"texto": "Obedecieron el mandato", "correcta": false},
+        {"texto": "Confirmaron la palabra con señales", "correcta": false},
+        {"texto": "Bautizaron a muchos", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Qué hizo el Señor?",
+      "respuestas": [
+        {"texto": "Trabajaba con ellos", "correcta": true},
+        {"texto": "Los guiaba", "correcta": false},
+        {"texto": "Confirmaba la palabra", "correcta": false},
+        {"texto": "Les daba poder", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    },
+    {
+      "pregunta": "¿Dónde está sentado?",
+      "respuestas": [
+        {"texto": "A la diestra de Dios", "correcta": true},
+        {"texto": "En el trono", "correcta": false},
+        {"texto": "En las alturas", "correcta": false},
+        {"texto": "En gloria", "correcta": false}
+      ],
+      "estado": "pendiente",
+      "contestada": false
+    }
+  ]
+}
